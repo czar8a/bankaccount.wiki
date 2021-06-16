@@ -1,5 +1,3 @@
-I'm attaching the challenge code. I told to Andres that I'm not too well versed in frontEnd development. For that reason, I made the backEnd API for this challenge.
-
 I wrote the backEnd using spring-boot 2.5.0 and JDK 11, Eclipse IDE for Enterprise Java and Web Developers - 2021-03 was used to write the code. 
 
 I'm attaching a postMan project whit full request examples.
