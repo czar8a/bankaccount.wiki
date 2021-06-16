@@ -26,9 +26,6 @@ When the project is running swagger documentation API could be review in the URL
 JDK 11
 https://download.java.net/java/GA/jdk11/9/GPL/openjdk-11.0.2_windows-x64_bin.zip 
 
-swagger-ui 
-http://localhost:8585/swagger-ui.html#/
-
 ![imagen](https://user-images.githubusercontent.com/13644119/122290685-9dfff100-ceb9-11eb-8c7f-2a0872dddb47.png)
 
 
