@@ -15,8 +15,9 @@ Your company wants to provide an API to see the list of transfers made in the la
 
 ● The amount of the transfer must be shown always in USD, if the transfer was made in a different currency, apply the conversion using the next public API
 
-https://api.exchangeratesapi.io/latest?base=USD (documentation:
-https://exchangeratesapi.io/)
+https://api.exchangeratesapi.io/latest?base=USD 
+
+(documentation:https://exchangeratesapi.io/)
 
 ● The UI must let the user filter by date or movement type or both
 
